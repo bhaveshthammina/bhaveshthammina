@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GoWinDa – Neon Site</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron&family=Poppins&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="glass">
+    <ul>
+      <li><a href="#" onclick="showPage('home')">🏠 Home</a></li>
+      <li><a href="#" onclick="showPage('games')">🎮 Games</a></li>
+      <li><a href="#" onclick="showPage('contact')">📬 Contact</a></li>
+    </ul>
+  </nav>
+
+  <div id="home" class="page active">
+    <div class="container hero">
+      <h1>⚡ GoWinDa</h1>
+      <p>Welcome to the future of mobile gaming!</p>
+      <a href="#" class="cta-button" onclick="showPage('games')">Explore Games</a>
+    </div>
+  </div>
+
+  <div id="games" class="page">
+    <div class="container">
+      <h1>🎮 Our Games</h1>
+      <div class="games-grid">
+        <div class="game-card">
+          <h3>Neon Runner</h3>
+          <p>Speed-based endless game</p>
+          <a href="#" class="download-btn">Download</a>
+        </div>
+        <div class="game-card">
+          <h3>Shadow Quest</h3>
+          <p>Adventure RPG</p>
+          <a href="#" class="download-btn">Download</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="contact" class="page">
+    <div class="container">
+      <h1>📬 Contact Us</h1>
+      <form onsubmit="handleSubmit(event)">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>

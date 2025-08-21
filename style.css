@@ -1,0 +1,130 @@
+body {
+  margin: 0;
+  background-color: #000000;
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+}
+
+nav {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  padding: 15px;
+  text-align: center;
+  border-bottom: 1px solid #222;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: inline-flex;
+  gap: 30px;
+}
+
+nav a {
+  color: #ffea00;
+  font-weight: bold;
+  text-decoration: none;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1rem;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color: #ffffff;
+}
+
+.page {
+  display: none;
+  padding: 120px 20px 50px;
+  min-height: 100vh;
+}
+
+.page.active {
+  display: block;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(255, 255, 0, 0.2);
+}
+
+.hero h1 {
+  color: #ffea00;
+  font-family: 'Orbitron', sans-serif;
+  text-align: center;
+  font-size: 3em;
+  text-shadow: 0 0 10px #ffea00;
+}
+
+.hero p {
+  text-align: center;
+  font-size: 1.2em;
+}
+
+.cta-button, .download-btn, button {
+  background-color: #ffea00;
+  color: black;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  font-family: 'Orbitron', sans-serif;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.cta-button:hover, .download-btn:hover, button:hover {
+  background-color: #fff200;
+  transform: scale(1.05);
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.game-card {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 0 15px rgba(255, 255, 0, 0.1);
+  text-align: center;
+}
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 8px;
+  color: white;
+}
+.electric-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background: repeating-linear-gradient(
+    -45deg,
+    #111 0px,
+    #111 10px,
+    #ffea00 10px,
+    #ffea00 11px
+  );
+  background-size: 200% 200%;
+  animation: electricFlow 1s linear infinite;
+  opacity: 0.20; /* subtle */
+}
+
